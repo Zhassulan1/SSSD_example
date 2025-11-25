@@ -214,3 +214,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SOPS - DO NOT commit unencrypted secrets
+secrets.yaml
+secrets.json
+secrets.env
+
+# Vault configuration
+.vault-token
+.env.vault
+vault-token.txt
+
+SECRETS_MANAGEMENT.md

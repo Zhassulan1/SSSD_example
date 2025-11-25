@@ -1,0 +1,12 @@
+# SOPS configuration for secrets encryption
+# Replace YOUR_GPG_FINGERPRINT_HERE with your actual GPG key fingerprint
+#
+# To get your GPG fingerprint, run:
+#   gpg --list-secret-keys --keyid-format LONG
+#
+# The fingerprint is the long hex string (e.g., 1234567890ABCDEF1234567890ABCDEF12345678)
+
+creation_rules:
+  - path_regex: secrets\.enc\.yaml$
+    pgp: "52827F08AE46FE92DF5AB2E8415BFAF45DD38594"
+    encrypted_regex: '^(api_secret|db_username|db_password|.*_secret|.*_password)$'
